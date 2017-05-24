@@ -6,7 +6,7 @@ Inspiration:
 * Build business case on e-commerce, augmented reality, etc.
 
 How it works?
-* Based on Convolution Neural Network enhanced with Conditional Random Field to train the object segmentation model 
+* Based on Convolution Neural Network enhanced with Conditional Random Field to train the object segmentation model using caffe
 * Visual search web services to query the trained model
 * Mobile web site to serve visual search query from different kinds of mobile device
 
